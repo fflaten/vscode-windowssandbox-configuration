@@ -1,5 +1,11 @@
 # Changelog
 
+## [1.0.0] - 2026-10-12
+
+- Renamed extension and added trademark footer
+- Updated build dependencies
+- Updated release workflow to use Trusted Publishing (OIDC)
+
 ## [0.0.4] - 2025-07-07
 
 - Updated icon
