@@ -1,4 +1,4 @@
-# Windows Sandbox Configuration
+# XML Support for Windows Sandbox Configuration
 
 Visual Studio Code extension for authoring *.wsb configuration files for Windows Sandbox.
 
@@ -22,3 +22,9 @@ This extension depends on Red Hat's [XML](https://marketplace.visualstudio.com/i
 2. Create or open a new *.wsb file
 3. The language should be auto-detected as Windows Sandbox
 4. Start writing or trigger code completion.
+
+## Trademarks
+
+Windows is a registered trademark of Microsoft Corporation in the United States and/or other countries.
+
+"XML Support for Windows Sandbox Configuration" is an independent open-source project and is not affiliated with, endorsed, or sponsored by Microsoft Corporation.
