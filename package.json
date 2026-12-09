@@ -2,7 +2,7 @@
   "name": "windowssandbox-configuration",
   "displayName": "XML Support for Windows Sandbox Configuration",
   "description": "Support for authoring configuration files for Windows Sandbox (*.wsb)",
-  "version": "0.0.4",
+  "version": "0.0.5",
   "preview": true,
   "publisher": "fflaten",
   "license": "MIT",
