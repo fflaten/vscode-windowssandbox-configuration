@@ -1,6 +1,6 @@
 {
   "name": "windowssandbox-configuration",
-  "displayName": "XML Support for Windows Sandbox Configuration",
+  "displayName": "XML Support for WSB Configuration",
   "description": "Support for authoring configuration files for Windows Sandbox (*.wsb)",
   "version": "1.0.0",
   "publisher": "fflaten",
