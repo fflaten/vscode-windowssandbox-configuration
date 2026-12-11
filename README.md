@@ -1,4 +1,4 @@
-# XML Support for Windows Sandbox Configuration
+# XML Support for WSB Configuration
 
 Visual Studio Code extension for authoring *.wsb configuration files for Windows Sandbox.
 
