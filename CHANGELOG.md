@@ -1,6 +1,10 @@
 # Changelog
 
-## [1.0.0] - 2026-10-12
+## [1.0.1] - 2026-12-11
+
+- Renamed extension
+
+## [1.0.0] - 2026-12-10
 
 - Renamed extension and added trademark footer
 - Updated build dependencies
